@@ -1,4 +1,4 @@
-in `analyze_morestat.py`:
+# in `analyze_morestat.py`:
 ## external(usage)
 same as analyze.py, changes `analyze.sh` to use `analyze_morestat.py`:
 ```
@@ -27,7 +27,7 @@ runBlock = OrderedDict([(str(StatKeyword.Dgen),[]), (str(StatKeyword.Darr),[]), 
 ```
 `statBlock` counts value for each statistic block and `runBlock` counts each run block.
 
-in `ndncon_autotest-eth.sh`:
+# in `ndncon_autotest-eth.sh`:
 ## external(usage)
 same as `ndncon_autotest_tb.sh` and `ndncon_autotest.sh`:
 ```
