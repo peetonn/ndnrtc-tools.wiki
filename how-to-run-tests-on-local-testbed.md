@@ -1,4 +1,4 @@
-# Before running tests:
+# Before tests:
 * check the ndncon version on each mac machine (also NFD version)
 * check whether ndnrtc-tools folder is mounted correctly (use Finder or ls command). If not, it might be the network connection problem, first ping the hub machine; if successful, sshfs to mount
 * check whether the WIFI connection on each mac machine is turned off
