@@ -3,6 +3,7 @@
 * check whether ndnrtc-tools folder is mounted correctly (use Finder or ls command). If not, it might be the network connection problem, first ping the hub machine; if successful, sshfs to mount
 * check whether the WIFI connection on each mac machine is turned off
 * check the disk free space (it depends how many tests you want to run)
+* check resolution, bit rate, segment size, log level and etc on each cp
 * run a few quick tests to test all these settings: 
 ```
 ndncon_autotest.sh _or_ ndncon_autotest-eth.sh -s tests_setup-tmp.txt -t 40 (just run for a short time, in seconds)
